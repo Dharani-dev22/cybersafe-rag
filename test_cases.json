@@ -1,0 +1,14 @@
+[
+  {"question": "What makes a password strong?", "expected": "C01"},
+  {"question": "How can I identify a phishing email?", "expected": "C02"},
+  {"question": "Should I share my OTP with the bank?", "expected": "C03"},
+  {"question": "How can I protect my personal information on social media?", "expected": "C04"},
+  {"question": "What is ransomware?", "expected": "C05"},
+  {"question": "Is it safe to use public Wi-Fi for banking?", "expected": "C06"},
+  {"question": "What is two-step verification?", "expected": "C09"},
+  {"question": "A caller says my KYC is pending and my SIM will be blocked. What should I do?", "expected": "C10"},
+  {"question": "Why should I install software updates?", "expected": "C11"},
+  {"question": "How do I report online fraud and lose money?", "expected": "C15"},
+  {"question": "What is the hostel curfew?", "expected": "none"},
+  {"question": "What is the capital of France?", "expected": "none"}
+]
